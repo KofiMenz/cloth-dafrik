@@ -51,7 +51,7 @@ export function Wordmark({ light = false, size = 15 }: { light?: boolean; size?:
           fontFamily: fonts.semibold, fontWeight: '600',
           fontSize: size * 0.58,
           letterSpacing: size * 0.3,
-          color: colors.gold,
+          color: light ? colors.goldBright : colors.goldDeep,
           marginTop: 1,
         }}>
         D&apos;AFRIKA
@@ -84,7 +84,7 @@ export function TopBar({ light = false }: { light?: boolean }) {
       <Wordmark light={light} />
       <View style={styles.topBarRight}>
         <View style={styles.location}>
-          <Ionicons name="location-outline" size={13} color={colors.gold} />
+          <Ionicons name="location-outline" size={13} color={light ? colors.goldBright : colors.goldDeep} />
           <Text style={[styles.locationText, light && { color: colors.ivoryDeep }]}>
             Accra, GH
           </Text>
@@ -160,8 +160,8 @@ export function SectionHeader({
       </View>
       {action ? (
         <Pressable onPress={onAction} accessibilityRole="button" style={styles.sectionAction}>
-          <Text style={styles.sectionActionText}>{action}</Text>
-          <Ionicons name="arrow-forward" size={13} color={colors.gold} />
+          <Text style={[styles.sectionActionText, light && { color: colors.goldBright }]}>{action}</Text>
+          <Ionicons name="arrow-forward" size={13} color={light ? colors.goldBright : colors.goldDeep} />
         </Pressable>
       ) : null}
     </View>
@@ -225,7 +225,7 @@ export function Badge({
   tone?: 'gold' | 'green' | 'burgundy' | 'neutral' | 'dark';
 }) {
   const palette = {
-    gold: { bg: 'rgba(198,161,90,0.16)', fg: '#7A5A22' },
+    gold: { bg: 'rgba(198,161,90,0.16)', fg: colors.goldDeep },
     green: { bg: 'rgba(47,107,79,0.12)', fg: colors.success },
     burgundy: { bg: 'rgba(92,31,46,0.10)', fg: colors.burgundy },
     neutral: { bg: 'rgba(11,10,9,0.06)', fg: colors.muted },
@@ -256,7 +256,7 @@ export function Stars({ rating, count, light = false }: { rating: number; count?
           key={i}
           name={i <= Math.round(rating) ? 'star' : 'star-outline'}
           size={10}
-          color={colors.gold}
+          color={light ? colors.goldBright : colors.goldDeep}
         />
       ))}
       <Text
@@ -341,7 +341,7 @@ export function EmptyState({
   return (
     <View style={styles.empty}>
       <View style={styles.emptyIcon}>
-        <Ionicons name={icon} size={26} color={colors.gold} />
+        <Ionicons name={icon} size={26} color={colors.goldDeep} />
       </View>
       <Text style={styles.emptyTitle}>{title}</Text>
       <Text style={styles.emptyBody}>{body}</Text>
@@ -419,7 +419,7 @@ const styles = StyleSheet.create({
     marginTop: 3,
   },
   sectionAction: { flexDirection: 'row', alignItems: 'center', gap: 4, paddingBottom: 4 },
-  sectionActionText: { fontFamily: fonts.medium, fontWeight: '500', fontSize: 11, letterSpacing: 0.6, color: colors.gold },
+  sectionActionText: { fontFamily: fonts.medium, fontWeight: '500', fontSize: 11, letterSpacing: 0.6, color: colors.goldDeep },
   button: {
     flexDirection: 'row',
     alignItems: 'center',

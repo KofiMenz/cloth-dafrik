@@ -110,7 +110,7 @@ export default function CheckoutScreen() {
               key={option.id}
               onPress={() => setPayment(option.id)}
               style={[styles.option, payment === option.id && styles.optionActive]}>
-              <Ionicons name={option.icon} size={18} color={payment === option.id ? colors.gold : colors.muted} />
+              <Ionicons name={option.icon} size={18} color={payment === option.id ? colors.goldDeep : colors.muted} />
               <View style={{ flex: 1 }}>
                 <Text style={styles.optionTitle}>{option.label}</Text>
                 <Text style={styles.optionNote}>{option.note}</Text>
@@ -200,7 +200,7 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
   },
   radioOn: { borderColor: colors.gold },
-  radioDot: { width: 10, height: 10, borderRadius: 5, backgroundColor: colors.gold },
+  radioDot: { width: 10, height: 10, borderRadius: 5, backgroundColor: colors.goldDeep },
   summary: {
     padding: 15,
     borderRadius: 14,

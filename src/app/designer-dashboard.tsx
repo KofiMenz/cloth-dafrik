@@ -296,7 +296,7 @@ export default function DesignerDashboard() {
                   'One AFRIK TRENDING boost each quarter',
                 ].map((feature) => (
                   <View key={feature} style={styles.featureRow}>
-                    <Ionicons name="checkmark" size={13} color={colors.gold} />
+                    <Ionicons name="checkmark" size={13} color={colors.goldDeep} />
                     <Text style={styles.featureText}>{feature}</Text>
                   </View>
                 ))}
@@ -342,16 +342,16 @@ const styles = StyleSheet.create({
     fontSize: 9,
     letterSpacing: 1.2,
     textTransform: 'uppercase',
-    color: 'rgba(247,241,229,0.55)',
+    color: 'rgba(247,241,229,0.62)',
   },
   heroBrand: { fontFamily: fonts.display, fontSize: 26, color: colors.ivory, marginTop: 2 },
-  heroMeta: { fontFamily: fonts.body, fontSize: 9.5, color: 'rgba(247,241,229,0.55)', marginTop: 1 },
+  heroMeta: { fontFamily: fonts.body, fontSize: 9.5, color: 'rgba(247,241,229,0.62)', marginTop: 1 },
   heroRevenueLabel: {
     fontFamily: fonts.medium, fontWeight: '500',
     fontSize: 9,
     letterSpacing: 1.4,
     textTransform: 'uppercase',
-    color: 'rgba(247,241,229,0.5)',
+    color: 'rgba(247,241,229,0.62)',
     marginTop: 20,
   },
   heroRevenue: { fontFamily: fonts.display, fontSize: 40, lineHeight: 44, color: colors.ivory },
@@ -370,7 +370,7 @@ const styles = StyleSheet.create({
     fontFamily: fonts.medium, fontWeight: '500',
     fontSize: 7,
     letterSpacing: 0.6,
-    color: 'rgba(247,241,229,0.45)',
+    color: 'rgba(247,241,229,0.62)',
   },
   heroStats: {
     flexDirection: 'row',
@@ -387,7 +387,7 @@ const styles = StyleSheet.create({
     fontSize: 7.5,
     letterSpacing: 1,
     textTransform: 'uppercase',
-    color: 'rgba(247,241,229,0.45)',
+    color: 'rgba(247,241,229,0.62)',
     marginTop: 1,
   },
   heroStatDivider: { width: 1, height: 22, backgroundColor: 'rgba(247,241,229,0.14)' },

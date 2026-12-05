@@ -72,7 +72,7 @@ export default function HomeScreen() {
             { icon: 'airplane-outline' as const, label: 'Ships worldwide' },
           ].map((item) => (
             <View key={item.label} style={styles.trustItem}>
-              <Ionicons name={item.icon} size={14} color={colors.gold} />
+              <Ionicons name={item.icon} size={14} color={colors.goldDeep} />
               <Text style={styles.trustText}>{item.label}</Text>
             </View>
           ))}
@@ -123,7 +123,7 @@ export default function HomeScreen() {
                   <Ionicons
                     name={hasVoted ? 'arrow-up-circle' : 'arrow-up-circle-outline'}
                     size={17}
-                    color={hasVoted ? colors.ink : colors.gold}
+                    color={hasVoted ? colors.ink : colors.goldDeep}
                   />
                   <Text style={[styles.voteText, hasVoted && { color: colors.ink }]}>
                     {(entry.votes + (hasVoted ? 1 : 0)).toLocaleString('en-US')}
@@ -358,7 +358,7 @@ const styles = StyleSheet.create({
   rank: {
     fontFamily: fonts.display,
     fontSize: 24,
-    color: colors.gold,
+    color: colors.goldDeep,
     width: 24,
     textAlign: 'center',
   },
@@ -368,7 +368,7 @@ const styles = StyleSheet.create({
     fontSize: 8,
     letterSpacing: 1.3,
     textTransform: 'uppercase',
-    color: colors.gold,
+    color: colors.goldDeep,
   },
   trendName: { fontFamily: fonts.display, fontSize: 18, color: colors.ink, marginTop: 1 },
   trendBrand: { fontFamily: fonts.body, fontSize: 10.5, color: colors.muted, marginTop: 1 },
@@ -384,7 +384,7 @@ const styles = StyleSheet.create({
     paddingVertical: 6,
   },
   voteActive: { backgroundColor: colors.gold, borderColor: colors.gold },
-  voteText: { fontFamily: fonts.semibold, fontWeight: '600', fontSize: 9.5, color: colors.gold },
+  voteText: { fontFamily: fonts.semibold, fontWeight: '600', fontSize: 9.5, color: colors.goldDeep },
   countryRow: { paddingHorizontal: layout.page, gap: 10 },
   countryCard: {
     width: 150,
@@ -521,6 +521,6 @@ const styles = StyleSheet.create({
     fontSize: 8.5,
     letterSpacing: 1,
     textTransform: 'uppercase',
-    color: 'rgba(247,241,229,0.5)',
+    color: 'rgba(247,241,229,0.68)',
   },
 });

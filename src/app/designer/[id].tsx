@@ -87,13 +87,13 @@ export default function DesignerScreen() {
               <Text style={styles.aboutStory}>{designer.story}</Text>
               <View style={styles.aboutMetaRow}>
                 <View style={styles.aboutMeta}>
-                  <Ionicons name="location-outline" size={13} color={colors.gold} />
+                  <Ionicons name="location-outline" size={13} color={colors.goldDeep} />
                   <Text style={styles.aboutMetaText}>
                     {designer.city}, {designer.country}
                   </Text>
                 </View>
                 <View style={styles.aboutMeta}>
-                  <Ionicons name="ribbon-outline" size={13} color={colors.gold} />
+                  <Ionicons name="ribbon-outline" size={13} color={colors.goldDeep} />
                   <Text style={styles.aboutMetaText}>Designer since {designer.since}</Text>
                 </View>
               </View>
@@ -175,7 +175,7 @@ const styles = StyleSheet.create({
     fontSize: 8.5,
     letterSpacing: 1.8,
     textTransform: 'uppercase',
-    color: colors.gold,
+    color: colors.goldDeep,
   },
   aboutTitle: { fontFamily: fonts.display, fontSize: 21, color: colors.ink, marginTop: 4 },
   aboutStory: {

@@ -9,32 +9,26 @@ export const colors = {
   ivoryDeep: '#EDE2CE',
   gold: '#C6A15A',
   goldBright: '#DDBB74',
+  goldDeep: '#7A5A22',
   burgundy: '#5C1F2E',
   forest: '#1E3A2B',
   clay: '#A65E3F',
-  muted: '#7C7264',
-  mutedLight: '#A89C8A',
+  muted: '#6E6355',
+  mutedLight: '#776C5B',
   line: 'rgba(11, 10, 9, 0.10)',
   white: '#FFFFFF',
   success: '#2F6B4F',
   danger: '#A33B3B',
 };
 
-const titleFamily = Platform.select({
-  web: 'Tahoma',
-  ios: 'System',
-  android: 'sans-serif',
-  default: 'Tahoma',
-}) as string;
-
 export const fonts = {
-  display: titleFamily,
-  displayLight: titleFamily,
-  displayItalic: titleFamily,
-  body: titleFamily,
-  medium: titleFamily,
-  semibold: titleFamily,
-  bold: titleFamily,
+  display: 'CormorantGaramond_600SemiBold',
+  displayLight: 'CormorantGaramond_300Light',
+  displayItalic: 'CormorantGaramond_500Medium_Italic',
+  body: 'Jost_400Regular',
+  medium: 'Jost_500Medium',
+  semibold: 'Jost_600SemiBold',
+  bold: 'Jost_700Bold',
 };
 
 export const cardShadow = Platform.select({

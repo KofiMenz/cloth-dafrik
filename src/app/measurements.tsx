@@ -78,7 +78,7 @@ export default function MeasurementsScreen() {
         </View>
 
         <View style={styles.privacy}>
-          <Ionicons name="lock-closed-outline" size={14} color={colors.gold} />
+          <Ionicons name="lock-closed-outline" size={14} color={colors.goldDeep} />
           <Text style={styles.privacyText}>
             Stored on your account. Shared only with the atelier for an active commission, and never
             shown publicly.

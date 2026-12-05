@@ -34,10 +34,10 @@ export type Country = {
 export const countries: Country[] = [
   { name: 'Ghana', fabric: 'Kente · Fugu', tone: '#1E3A2B' },
   { name: 'Nigeria', fabric: 'Ankara · Aso Oke', tone: '#5C1F2E' },
-  { name: 'Senegal', fabric: 'Boubou · Bazin', tone: '#A65E3F' },
+  { name: 'Senegal', fabric: 'Boubou · Bazin', tone: '#6E3A28' },
   { name: 'South Africa', fabric: 'Shweshwe', tone: '#31323B' },
-  { name: 'Kenya', fabric: 'Kitenge · Maasai', tone: '#7A4632' },
-  { name: "Côte d'Ivoire", fabric: 'Woodin · Kita', tone: '#8A5A1E' },
+  { name: 'Kenya', fabric: 'Kitenge · Maasai', tone: '#6A3B29' },
+  { name: "Côte d'Ivoire", fabric: 'Woodin · Kita', tone: '#63401F' },
   { name: 'Mali', fabric: 'Bogolan', tone: '#55402C' },
   { name: 'Ethiopia', fabric: 'Habesha', tone: '#6B2B29' },
 ];

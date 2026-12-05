@@ -140,7 +140,7 @@ export default function ExploreScreen() {
               {country !== 'All' ? ` · ${country}` : ''}
             </Text>
             <View style={{ flexDirection: 'row', alignItems: 'center', gap: 5 }}>
-              <Ionicons name="shield-checkmark-outline" size={12} color={colors.gold} />
+              <Ionicons name="shield-checkmark-outline" size={12} color={colors.goldDeep} />
               <Text style={styles.verifiedNote}>Verified sellers only available</Text>
             </View>
           </View>

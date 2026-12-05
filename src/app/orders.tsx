@@ -101,7 +101,7 @@ export default function OrdersScreen() {
         ) : null}
 
         <View style={styles.helpCard}>
-          <Ionicons name="chatbubbles-outline" size={17} color={colors.gold} />
+          <Ionicons name="chatbubbles-outline" size={17} color={colors.goldDeep} />
           <View style={{ flex: 1 }}>
             <Text style={styles.helpTitle}>Something not right?</Text>
             <Text style={styles.helpBody}>

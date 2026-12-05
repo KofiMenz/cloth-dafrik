@@ -105,7 +105,7 @@ export default function ProfileScreen() {
                   onPress={() => router.push(item.href as never)}
                   style={({ pressed }) => [styles.menuRow, pressed && { opacity: 0.7 }]}>
                   <View style={styles.menuIcon}>
-                    <Ionicons name={item.icon} size={17} color={colors.gold} />
+                    <Ionicons name={item.icon} size={17} color={colors.goldDeep} />
                   </View>
                   <View style={{ flex: 1 }}>
                     <Text style={styles.menuTitle}>{item.title}</Text>
@@ -161,7 +161,7 @@ export default function ProfileScreen() {
 
         {Platform.OS === 'web' ? (
           <Pressable onPress={() => router.push('/admin')} style={styles.adminCard}>
-            <Ionicons name="grid-outline" size={16} color={colors.gold} />
+            <Ionicons name="grid-outline" size={16} color={colors.goldDeep} />
             <View style={{ flex: 1 }}>
               <Text style={styles.adminTitle}>Platform administration</Text>
               <Text style={styles.adminCaption}>Designer verification, moderation, AFRIK TRENDING</Text>

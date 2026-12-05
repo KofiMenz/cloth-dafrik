@@ -235,7 +235,7 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     backgroundColor: colors.ivory,
   },
-  currentDot: { width: 8, height: 8, borderRadius: 4, backgroundColor: colors.gold },
+  currentDot: { width: 8, height: 8, borderRadius: 4, backgroundColor: colors.goldDeep },
   timelineLine: { width: 1.5, flex: 1, backgroundColor: 'rgba(11,10,9,0.12)', marginVertical: 3 },
   timelineLabel: { fontFamily: fonts.medium, fontWeight: '500', fontSize: 12.5, color: colors.muted },
   timelineNote: { fontFamily: fonts.body, fontSize: 9.5, color: colors.mutedLight, marginTop: 2 },

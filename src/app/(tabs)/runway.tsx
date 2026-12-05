@@ -133,7 +133,7 @@ function LookChip({ productId }: { productId: string }) {
         </Text>
         <Text style={styles.lookCategory}>{product.category}</Text>
       </View>
-      <Ionicons name="arrow-forward" size={12} color={colors.gold} />
+      <Ionicons name="arrow-forward" size={12} color={colors.goldBright} />
     </Pressable>
   );
 }
@@ -240,7 +240,7 @@ const styles = StyleSheet.create({
     fontSize: 8.5,
     letterSpacing: 1.8,
     textTransform: 'uppercase',
-    color: 'rgba(247,241,229,0.55)',
+    color: 'rgba(247,241,229,0.62)',
     marginTop: 16,
     marginBottom: 8,
   },
@@ -266,7 +266,7 @@ const styles = StyleSheet.create({
     fontSize: 8.5,
     letterSpacing: 0.5,
     textTransform: 'uppercase',
-    color: 'rgba(247,241,229,0.5)',
+    color: 'rgba(247,241,229,0.62)',
     marginTop: 1,
   },
   dividerRow: {
@@ -282,7 +282,7 @@ const styles = StyleSheet.create({
     fontSize: 9,
     letterSpacing: 1.8,
     textTransform: 'uppercase',
-    color: 'rgba(247,241,229,0.55)',
+    color: 'rgba(247,241,229,0.62)',
   },
   dividerLine: { flex: 1, height: 1, backgroundColor: 'rgba(247,241,229,0.14)' },
   post: {
@@ -346,7 +346,7 @@ const styles = StyleSheet.create({
     fontStyle: 'italic',
     fontSize: 15,
     lineHeight: 23,
-    color: 'rgba(247,241,229,0.55)',
+    color: 'rgba(247,241,229,0.62)',
     textAlign: 'center',
     maxWidth: 420,
   },

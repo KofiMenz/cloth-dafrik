@@ -175,7 +175,7 @@ export default function CustomRequestScreen() {
         <View style={styles.section}>
           <Text style={styles.label}>Inspiration photos</Text>
           <View style={styles.uploadBox}>
-            <Ionicons name="images-outline" size={22} color={colors.gold} />
+            <Ionicons name="images-outline" size={22} color={colors.goldDeep} />
             <Text style={styles.uploadTitle}>Upload reference images</Text>
             <Text style={styles.uploadBody}>
               Photo uploads connect in Phase 2. For now, describe the reference in your notes.
@@ -184,7 +184,7 @@ export default function CustomRequestScreen() {
         </View>
 
         <View style={styles.measureCard}>
-          <Ionicons name="body-outline" size={17} color={colors.gold} />
+          <Ionicons name="body-outline" size={17} color={colors.goldDeep} />
           <View style={{ flex: 1 }}>
             <Text style={styles.measureTitle}>Measurements attached</Text>
             <Text style={styles.measureBody}>
@@ -301,7 +301,7 @@ const styles = StyleSheet.create({
   },
   measureTitle: { fontFamily: fonts.medium, fontWeight: '500', fontSize: 11.5, color: colors.ink },
   measureBody: { fontFamily: fonts.body, fontSize: 9.5, color: colors.muted, marginTop: 1 },
-  measureEdit: { fontFamily: fonts.medium, fontWeight: '500', fontSize: 10, color: colors.gold, textDecorationLine: 'underline' },
+  measureEdit: { fontFamily: fonts.medium, fontWeight: '500', fontSize: 10, color: colors.goldDeep, textDecorationLine: 'underline' },
   process: {
     marginHorizontal: layout.page,
     padding: 15,
@@ -315,7 +315,7 @@ const styles = StyleSheet.create({
   processNumber: {
     fontFamily: fonts.semibold, fontWeight: '600',
     fontSize: 10,
-    color: colors.gold,
+    color: colors.goldDeep,
     width: 16,
   },
   processText: { flex: 1, fontFamily: fonts.body, fontSize: 10.5, lineHeight: 16, color: colors.muted },
@@ -346,7 +346,7 @@ const styles = StyleSheet.create({
     fontSize: 9,
     letterSpacing: 2,
     textTransform: 'uppercase',
-    color: colors.gold,
+    color: colors.goldDeep,
   },
   successTitle: {
     fontFamily: fonts.display,

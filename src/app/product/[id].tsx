@@ -148,7 +148,7 @@ export default function ProductScreen() {
             <View style={styles.optionHeader}>
               <Text style={styles.optionLabel}>Choose size</Text>
               <Pressable onPress={() => router.push('/measurements')} style={{ flexDirection: 'row', gap: 4, alignItems: 'center' }}>
-                <Ionicons name="body-outline" size={12} color={colors.gold} />
+                <Ionicons name="body-outline" size={12} color={colors.goldDeep} />
                 <Text style={styles.optionLink}>Saved measurements</Text>
               </Pressable>
             </View>
@@ -226,7 +226,7 @@ export default function ProductScreen() {
                 { icon: 'shield-checkmark-outline' as const, label: 'Protection', value: 'Order protected · 7-day returns' },
               ].map((row) => (
                 <View key={row.label} style={styles.specRow}>
-                  <Ionicons name={row.icon} size={15} color={colors.gold} />
+                  <Ionicons name={row.icon} size={15} color={colors.goldDeep} />
                   <Text style={styles.specLabel}>{row.label}</Text>
                   <Text style={styles.specValue}>{row.value}</Text>
                 </View>
@@ -263,7 +263,7 @@ export default function ProductScreen() {
             <View style={styles.reviewHeader}>
               <Text style={styles.reviewTitle}>Reviews</Text>
               <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6 }}>
-                <Ionicons name="star" size={13} color={colors.gold} />
+                <Ionicons name="star" size={13} color={colors.goldDeep} />
                 <Text style={styles.reviewScore}>
                   {product.rating.toFixed(1)} · {product.reviews} verified
                 </Text>
@@ -339,7 +339,7 @@ const styles = StyleSheet.create({
     fontSize: 9.5,
     letterSpacing: 1.6,
     textTransform: 'uppercase',
-    color: colors.gold,
+    color: colors.goldDeep,
   },
   title: {
     fontFamily: fonts.display,
@@ -391,7 +391,7 @@ const styles = StyleSheet.create({
     textTransform: 'uppercase',
     color: colors.muted,
   },
-  optionLink: { fontFamily: fonts.medium, fontWeight: '500', fontSize: 10, color: colors.gold },
+  optionLink: { fontFamily: fonts.medium, fontWeight: '500', fontSize: 10, color: colors.goldDeep },
   wrapRow: { flexDirection: 'row', flexWrap: 'wrap', gap: 8 },
   sizeChip: {
     minWidth: 46,
@@ -506,7 +506,7 @@ const styles = StyleSheet.create({
   visitLink: {
     fontFamily: fonts.medium, fontWeight: '500',
     fontSize: 10.5,
-    color: colors.gold,
+    color: colors.goldDeep,
     textDecorationLine: 'underline',
   },
   reviewHeader: {

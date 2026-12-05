@@ -157,7 +157,7 @@ const styles = StyleSheet.create({
     fontSize: 8.5,
     letterSpacing: 1.4,
     textTransform: 'uppercase',
-    color: 'rgba(247,241,229,0.55)',
+    color: 'rgba(247,241,229,0.62)',
   },
   footerDivider: { width: 1, height: 24, backgroundColor: 'rgba(247,241,229,0.14)' },
 });
